@@ -1,0 +1,22 @@
+package com.skistation.reservationms.dto;
+
+import lombok.Getter;
+import lombok.Setter;
+import lombok.NoArgsConstructor;
+import lombok.AllArgsConstructor;
+import lombok.ToString;
+
+import java.util.Date;
+
+@Getter
+@Setter
+@NoArgsConstructor
+@AllArgsConstructor
+@ToString
+public class StudentDTO {
+    Long studentId;
+    String nomStudent;
+    String prenomStudent;
+    String nicStudent;
+    Date dateOfBirth;
+}
